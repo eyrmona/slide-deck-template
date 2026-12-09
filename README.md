@@ -284,9 +284,14 @@ next, a talk timer (`T` starts and pauses it) and whether you're ahead of or beh
 
 ## Publishing
 
-`npm run build` writes a static site to `dist/` that any static host can serve. For GitHub Pages, publish `dist/`
-(for example from a workflow that pushes it to a `gh-pages` branch). The build writes `dist/.nojekyll`, so GitHub
-Pages serves the files as built.
+`npm run build` writes a static site to `dist/` that any static host can serve. All links are relative, so it works
+from a subfolder as well as a domain root.
+
+**GitHub Pages:** the repo includes a workflow (`.github/workflows/pages.yml`) that builds the site and publishes it
+on every push to `main`. To turn it on, open the repo's **Settings → Pages** and set **Source** to
+**GitHub Actions**. (Don't use "Deploy from a branch": `dist/` isn't committed, so Pages would serve the source
+files instead of the decks.) The site appears at `https://<user>.github.io/<repo>/`, and the **Actions** tab shows
+each deploy.
 
 ## Troubleshooting
 
