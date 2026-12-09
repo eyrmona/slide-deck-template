@@ -388,12 +388,18 @@
         };
       };
       await document.fonts.ready;
+      // Mermaid draws in a scratch element to measure text. Give it one that's out of the page's flow,
+      // so it can't push the deck around while a diagram is drawn.
+      const scratch = document.createElement('div');
+      scratch.setAttribute('aria-hidden', 'true');
+      scratch.style.cssText = 'position:fixed;left:-10000px;top:0;width:1280px;visibility:hidden;pointer-events:none';
+      document.body.append(scratch);
       for (const [i, box] of diagrams.entries()) {
         const src = box.querySelector('script[type="text/x-mermaid"]');
         if (!src) continue;
         mermaid.initialize(themeFor(box));
         try {
-          const { svg } = await mermaid.render(`hd-diagram-${i + 1}`, src.textContent);
+          const { svg } = await mermaid.render(`hd-diagram-${i + 1}`, src.textContent, scratch);
           box.insertAdjacentHTML('beforeend', svg);
           const el = box.querySelector('svg');
           el.removeAttribute('height');
@@ -403,6 +409,7 @@
           box.insertAdjacentHTML('beforeend', `<p class="hd-diagram-error">Diagram could not be drawn: ${esc(err.message || err)}</p>`);
         }
       }
+      scratch.remove();
     });
     document.head.append(tag);
   }
