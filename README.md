@@ -10,6 +10,9 @@ presenter view with notes from a Markdown file, a timer and a preview of the nex
 The template comes with one example deck: twelve slides of placeholder content, including an animated slide and
 a playable one.
 
+**Live site:** <https://eyrmona.github.io/slide-deck-template/> ·
+[Example deck](https://eyrmona.github.io/slide-deck-template/example-deck/)
+
 **Contents:** [Quick start](#quick-start) · [How it fits together](#how-it-fits-together) ·
 [Apply your design system](#apply-your-design-system) · [Make your first deck](#make-your-first-deck) ·
 [Slide reference](#slide-reference) · [Presenter notes](#presenter-notes-and-the-presenter-view) ·
