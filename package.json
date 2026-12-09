@@ -1,0 +1,23 @@
+{
+  "name": "slide-deck-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A template for presentation decks, built as responsive web pages.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs --watch"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "jszip": "^3.10.2",
+    "mermaid": "^12.4.1"
+  },
+  "devDependencies": {
+    "@radix-ui/colors": "^3.0.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5"
+  }
+}

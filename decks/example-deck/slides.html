@@ -1,0 +1,214 @@
+<!--
+  Example deck: one slide per layout, filled with placeholder content.
+  Copy this folder to start a new deck, then replace the text and delete the slides you don't need.
+
+  One section element per slide (1280 × 720 canvas); add class="dark" for the dark theme.
+  Layout classes live in src/html-deck.css. Live pieces (src/html-deck.js):
+    data-terminal="example"         a scripted terminal session (scripts live in SCRIPTS)
+    data-ascii-scene                a looping ASCII scene (drawn by drawScene)
+    data-tictactoe                  a game of tic-tac-toe against the deck
+    .hd-diagram                     a Mermaid diagram
+  Presenter notes live in notes.md, next to this file.
+-->
+
+<!-- 1 · Cover -->
+<section class="dark">
+  <p class="hd-small" style="position:absolute;top:calc(60 * var(--u));left:calc(86 * var(--u))">Event name · Track or series</p>
+  <div class="hd-cover" style="top:calc(160 * var(--u));right:calc(400 * var(--u))">
+    <p class="hd-kicker">Talk type</p>
+    <h2 class="hd-display">Presentation title goes here</h2>
+    <p class="hd-sub">A one-sentence subtitle that says what the audience will take away</p>
+  </div>
+  <div class="hd-cover" style="top:calc(560 * var(--u))">
+    <div class="hd-people">
+      <p><b>Speaker One</b>Role · Organization</p>
+      <p><b>Speaker Two</b>Role · Organization</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · Agenda: numbered list + pull quote -->
+<section>
+  <p class="hd-label">Agenda</p>
+  <h2 class="hd-title">What we'll cover</h2>
+  <div class="hd-cols" style="grid-template-columns:calc(600 * var(--u)) 1fr">
+    <ol class="hd-num" style="margin-top:calc(10 * var(--u))">
+      <li><b>First topic</b>: a short description of the first section</li>
+      <li><b>Second topic</b>: a short description of the second section</li>
+      <li><b>Third topic</b>: a short description of the third section</li>
+    </ol>
+    <div class="hd-quote" style="align-self:start">
+      <p class="hd-quote-text">The one idea you want people to remember.</p>
+      <p class="hd-text" style="font-size:calc(16 * var(--u))">Who this talk is for, and what they'll be able to do afterwards.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · Section divider -->
+<section class="dark">
+  <div class="hd-section">
+    <p class="hd-section-num">01</p>
+    <h2 class="hd-section-title">First section title</h2>
+    <p class="hd-section-sub">One sentence on what this section covers and why it matters.</p>
+  </div>
+  <p class="hd-band"><span>Topic one</span><span class="is-off">Topic two</span><span class="is-off">Topic three</span></p>
+</section>
+
+<!-- 4 · Three cards -->
+<section>
+  <p class="hd-label">Section label</p>
+  <h2 class="hd-title">Three ideas side by side</h2>
+  <div class="hd-cards">
+    <div class="hd-card">
+      <span class="hd-card-icon">tag</span>
+      <h3>First idea</h3>
+      <p>A sentence or two that explains the first idea in plain words.</p>
+    </div>
+    <div class="hd-card">
+      <span class="hd-card-icon">tag</span>
+      <h3>Second idea</h3>
+      <p>A sentence or two that explains the second idea in plain words.</p>
+    </div>
+    <div class="hd-card">
+      <span class="hd-card-icon">tag</span>
+      <h3>Third idea</h3>
+      <p>A sentence or two that explains the third idea in plain words.</p>
+    </div>
+  </div>
+  <p class="hd-after">A closing statement that ties the cards together.<br><span>And a lighter second line that sets up what comes next.</span></p>
+</section>
+
+<!-- 5 · Two columns: text and code -->
+<section>
+  <p class="hd-label">Section label</p>
+  <h2 class="hd-title">Text on the left, an example on the right</h2>
+  <div class="hd-cols">
+    <div class="hd-stack">
+      <p class="hd-text">An opening paragraph that frames the problem in a sentence or two.</p>
+      <ul class="hd-list">
+        <li>A supporting point with a <b>key phrase</b> in bold</li>
+        <li>A second supporting point</li>
+        <li>A third point that leads into the example</li>
+      </ul>
+      <p class="hd-text">A closing sentence that points at the example.</p>
+    </div>
+    <div class="hd-stack" style="justify-content:center;gap:calc(16 * var(--u))">
+      <div>
+        <span class="hd-pre-label">Before</span>
+<pre class="hd-pre"><span class="c">// a comment</span>
+<span class="k">const</span> value = <span class="bad">'something to avoid'</span>;</pre>
+      </div>
+      <div>
+        <span class="hd-pre-label">After</span>
+<pre class="hd-pre"><span class="k">const</span> value = <span class="good">'the better way'</span>;
+<span class="k">export</span> <span class="k">default</span> value;</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Process flow -->
+<section>
+  <p class="hd-label">Section label</p>
+  <h2 class="hd-title">A process, step by step</h2>
+  <div class="hd-flow">
+    <div class="hd-flow-step"><b>Step one</b><p>What happens first.</p></div>
+    <span class="hd-flow-arrow" aria-hidden="true">→</span>
+    <div class="hd-flow-step"><b>Step two</b><p>What happens next.</p></div>
+    <span class="hd-flow-arrow" aria-hidden="true">→</span>
+    <div class="hd-flow-step is-key"><b>Key step</b><p>The step that matters most, highlighted.</p></div>
+    <span class="hd-flow-arrow" aria-hidden="true">→</span>
+    <div class="hd-flow-step"><b>Step four</b><p>What follows from it.</p></div>
+    <span class="hd-flow-arrow" aria-hidden="true">→</span>
+    <div class="hd-flow-step"><b>Result</b><p>Where the process ends up.</p></div>
+  </div>
+  <p class="hd-after" style="margin-top:calc(60 * var(--u));max-width:calc(900 * var(--u))">A statement about the process as a whole, <span>with a lighter clause that adds nuance.</span></p>
+</section>
+
+<!-- 7 · Diagram -->
+<section>
+  <p class="hd-label">Section label</p>
+  <h2 class="hd-title">How the pieces connect</h2>
+  <div class="hd-diagram" data-label="Diagram: an input goes through a decision; yes leads to outcome A, no leads to outcome B.">
+    <script type="text/x-mermaid">
+flowchart LR
+  A[Input] --> B{Decision?}
+  B -- Yes --> C[Outcome A]
+  B -- No --> D[Outcome B]
+    </script>
+  </div>
+  <p class="hd-diagram-cap">A caption that says what the diagram shows.<span>A second, lighter line with more detail.</span></p>
+</section>
+
+<!-- 8 · Code + live terminal -->
+<section>
+  <p class="hd-label">Section label</p>
+  <h2 class="hd-title">Code next to a live terminal</h2>
+  <div class="hd-cols" style="grid-template-columns:calc(520 * var(--u)) 1fr;gap:calc(32 * var(--u))">
+    <div class="hd-stack" style="gap:calc(12 * var(--u))">
+      <p class="hd-text">A sentence that explains what the code does and what to watch for in the terminal.</p>
+<pre class="hd-pre"><span class="c">// example.js</span>
+<span class="k">const</span> items = <span class="k">await</span> load(<span class="s">'data.json'</span>);
+<span class="k">for</span> (<span class="k">const</span> item <span class="k">of</span> items) {
+  console.log(<span class="s">`Processed ${item.name}`</span>);
+}</pre>
+      <p class="hd-text" style="font-size:calc(16 * var(--u))">The terminal plays a scripted session while this slide is shown.</p>
+    </div>
+    <div data-terminal="example" style="height:calc(452 * var(--u));font-size:calc(13 * var(--u))"></div>
+  </div>
+</section>
+
+<!-- 9 · Animation: ASCII scene -->
+<section>
+  <p class="hd-label">Animation</p>
+  <h2 class="hd-title">Slides can move</h2>
+  <p class="hd-lede">SVG and CSS based animations can be added to any slide.</p>
+  <div data-ascii-scene></div>
+</section>
+
+<!-- 10 · Interactive: tic-tac-toe -->
+<section class="dark">
+  <p class="hd-label">Interactive</p>
+  <h2 class="hd-title">Slides can be played</h2>
+  <div class="hd-cols" style="grid-template-columns:calc(440 * var(--u)) 1fr">
+    <div class="hd-stack">
+      <p class="hd-text">Every slide is a web page, so anything a page can do, a slide can do too.</p>
+      <ul class="hd-list">
+        <li>Buttons, forms, games and <b>live demos</b></li>
+        <li>Works with a mouse, a keyboard or a touch screen</li>
+        <li>Try it: you are <b>X</b>, the deck is <b>O</b></li>
+      </ul>
+      <p class="hd-text">It mostly blocks you. Mostly.</p>
+    </div>
+    <div class="hd-demo" style="justify-content:center">
+      <div data-tictactoe></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · Live demo break -->
+<section class="dark">
+  <div class="hd-break" style="top:calc(130 * var(--u))">
+    <p class="hd-break-tag"><span aria-hidden="true">↗</span> Live demo</p>
+    <h2 class="hd-section-title">Demo title</h2>
+    <p class="hd-section-sub">What the audience is about to see, in one sentence.</p>
+    <ul class="hd-break-list">
+      <li><code>Step 1</code> the first thing you'll show</li>
+      <li><code>Step 2</code> the second thing you'll show</li>
+      <li><code>Step 3</code> the result</li>
+    </ul>
+    <p class="hd-todo">Link to the demo</p>
+  </div>
+</section>
+
+<!-- 12 · Thank you -->
+<section class="dark">
+  <div class="hd-close">
+    <h2>Thank you</h2>
+    <p class="hd-sub">Questions?</p>
+    <div class="hd-people">
+      <p><b>Speaker One</b>Role · Organization</p>
+      <p><b>Speaker Two</b>Role · Organization</p>
+    </div>
+  </div>
+</section>

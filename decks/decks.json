@@ -1,0 +1,10 @@
+[
+  {
+    "dir": "example-deck",
+    "slug": "example-deck",
+    "title": "Example deck",
+    "description": "Twelve slide layouts, including an animated slide and a playable one, filled with placeholder content. Copy it to start a new deck.",
+    "date": "2026",
+    "minutes": 12
+  }
+]
